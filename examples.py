@@ -14,5 +14,22 @@ EXAMPLES = [
             "They are red or green."
         ],
         "answer": "Apples grow on trees."
+    },
+    {
+        "question": "Where do apples grow?",
+        "answer": "Apples grow on trees.",
+        "context": [
+            "Apples grow on trees.",
+            "They are fruits."
+        ]
+    },
+    {
+        "question": "Where do apples grow?",
+        "answer": "Apples grow on trees.",
+        "context": [
+            "Trees grow on apples.",
+            "This sentence is intentionally wrong."
+        ]
     }
 ]
+
