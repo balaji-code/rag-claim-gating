@@ -1,11 +1,18 @@
 def extract_claims(answer: str) -> list[str]:
-    """
-    Split answer into atomic factual claims.
-    For now: split by sentences.
-    """
-    claims = []
-    for sentence in answer.split("."):
-        s = sentence.strip()
-        if s:
-            claims.append(s)
-    return claims
+    if not answer:
+        return []
+
+    separators = [" and ", " but ", " while ", " however "]
+    claims = [answer.strip().rstrip(".")]
+
+    for sep in separators:
+        new_claims = []
+        for c in claims:
+            if sep in c:
+                parts = c.split(sep)
+                new_claims.extend(parts)
+            else:
+                new_claims.append(c)
+        claims = new_claims
+
+    return [c.strip().rstrip(".") for c in claims if c.strip()]
