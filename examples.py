@@ -30,6 +30,28 @@ EXAMPLES = [
             "Trees grow on apples.",
             "This sentence is intentionally wrong."
         ]
-    }
+    },
+    {
+        "question": "Where do apples grow?",
+        "answer": "Apples grow on trees.",
+        "context": [
+            "Apples grow on trees.",
+            "They are fruits."
+        ]
+    },
+    {
+        "question": "What do transformers do?",
+        "answer": "Transformers outperform RNNs and attention scales better with data.",
+        "context": [
+            "Attention scales well with large datasets."
+        ]
+    },
+    {
+        "question": "What is quantization?",
+        "answer": "Quantization reduces model size and makes models faster.",
+        "context": [
+            "Quantization reduces model size."
+        ]
+    },
 ]
 
